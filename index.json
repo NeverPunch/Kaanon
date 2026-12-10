@@ -824,12 +824,12 @@
         "name": "MangaFire",
         "packageName": "eu.kanade.tachiyomi.extension.all.kaanon.mangafire",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-all.kaanon.mangafire-v1.6.41.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-all.kaanon.mangafire-v1.6.42.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.all.kaanon.mangafire.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106041,
-        "versionName": "1.6.41",
+        "versionCode": 106042,
+        "versionName": "1.6.42",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -887,12 +887,12 @@
         "name": "MANGA Plus by SHUEISHA",
         "packageName": "eu.kanade.tachiyomi.extension.all.kaanon.mangaplusbyshueisha",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-all.kaanon.mangaplusbyshueisha-v1.6.70.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-all.kaanon.mangaplusbyshueisha-v1.6.71.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.all.kaanon.mangaplusbyshueisha.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106070,
-        "versionName": "1.6.70",
+        "versionCode": 106071,
+        "versionName": "1.6.71",
         "contentWarning": "SAFE",
         "sources": [
           {
@@ -964,12 +964,12 @@
         "name": "Manga Starz",
         "packageName": "eu.kanade.tachiyomi.extension.ar.kaanon.mangastarz",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ar.kaanon.mangastarz-v1.6.73.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ar.kaanon.mangastarz-v1.6.74.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ar.kaanon.mangastarz.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106073,
-        "versionName": "1.6.73",
+        "versionCode": 106074,
+        "versionName": "1.6.74",
         "contentWarning": "SAFE",
         "sources": [
           {
@@ -1069,12 +1069,12 @@
         "name": "BatCave",
         "packageName": "eu.kanade.tachiyomi.extension.en.kaanon.batcave",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.batcave-v1.6.15.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.batcave-v1.6.16.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.en.kaanon.batcave.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106015,
-        "versionName": "1.6.15",
+        "versionCode": 106016,
+        "versionName": "1.6.16",
         "contentWarning": "SAFE",
         "sources": [
           {
@@ -1366,12 +1366,12 @@
         "name": "Mangago",
         "packageName": "eu.kanade.tachiyomi.extension.en.kaanon.mangago",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.mangago-v1.6.47.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.mangago-v1.6.48.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.en.kaanon.mangago.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106047,
-        "versionName": "1.6.47",
+        "versionCode": 106048,
+        "versionName": "1.6.48",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -1387,12 +1387,12 @@
         "name": "MangaHub",
         "packageName": "eu.kanade.tachiyomi.extension.en.kaanon.mangahub",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.mangahub-v1.6.52.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.mangahub-v1.6.53.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.en.kaanon.mangahub.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106052,
-        "versionName": "1.6.52",
+        "versionCode": 106053,
+        "versionName": "1.6.53",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -1555,12 +1555,12 @@
         "name": "ManhuaTop",
         "packageName": "eu.kanade.tachiyomi.extension.en.kaanon.manhuatop",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.manhuatop-v1.6.60.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.manhuatop-v1.6.61.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.en.kaanon.manhuatop.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106060,
-        "versionName": "1.6.60",
+        "versionCode": 106061,
+        "versionName": "1.6.61",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -1576,12 +1576,12 @@
         "name": "ManhuaUS",
         "packageName": "eu.kanade.tachiyomi.extension.en.kaanon.manhuaus",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.manhuaus-v1.6.67.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.manhuaus-v1.6.68.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.en.kaanon.manhuaus.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106067,
-        "versionName": "1.6.67",
+        "versionCode": 106068,
+        "versionName": "1.6.68",
         "contentWarning": "SAFE",
         "sources": [
           {
@@ -1597,12 +1597,12 @@
         "name": "Mgread.io",
         "packageName": "eu.kanade.tachiyomi.extension.en.kaanon.mgreadio",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.mgreadio-v1.6.12.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.mgreadio-v1.6.13.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.en.kaanon.mgreadio.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106012,
-        "versionName": "1.6.12",
+        "versionCode": 106013,
+        "versionName": "1.6.13",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -1765,12 +1765,12 @@
         "name": "VIZ",
         "packageName": "eu.kanade.tachiyomi.extension.en.kaanon.viz",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.viz-v1.6.32.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.viz-v1.6.33.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.en.kaanon.viz.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106032,
-        "versionName": "1.6.32",
+        "versionCode": 106033,
+        "versionName": "1.6.33",
         "contentWarning": "SAFE",
         "sources": [
           {
@@ -1856,12 +1856,12 @@
         "name": "YaoiScan",
         "packageName": "eu.kanade.tachiyomi.extension.en.kaanon.yaoiscan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.yaoiscan-v1.6.62.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-en.kaanon.yaoiscan-v1.6.63.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.en.kaanon.yaoiscan.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106062,
-        "versionName": "1.6.62",
+        "versionCode": 106063,
+        "versionName": "1.6.63",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -1898,12 +1898,12 @@
         "name": "LectorXD",
         "packageName": "eu.kanade.tachiyomi.extension.es.kaanon.lectorxd",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-es.kaanon.lectorxd-v1.6.6.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-es.kaanon.lectorxd-v1.6.7.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.es.kaanon.lectorxd.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106006,
-        "versionName": "1.6.6",
+        "versionCode": 106007,
+        "versionName": "1.6.7",
         "contentWarning": "SAFE",
         "sources": [
           {
@@ -1982,12 +1982,12 @@
         "name": "Yupmanga",
         "packageName": "eu.kanade.tachiyomi.extension.es.kaanon.yupmanga",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-es.kaanon.yupmanga-v1.6.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-es.kaanon.yupmanga-v1.6.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.es.kaanon.yupmanga.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106004,
-        "versionName": "1.6.4",
+        "versionCode": 106005,
+        "versionName": "1.6.5",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2045,12 +2045,12 @@
         "name": "Scan-Manga",
         "packageName": "eu.kanade.tachiyomi.extension.fr.kaanon.scanmanga",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-fr.kaanon.scanmanga-v1.6.5.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-fr.kaanon.scanmanga-v1.6.6.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.fr.kaanon.scanmanga.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106005,
-        "versionName": "1.6.5",
+        "versionCode": 106006,
+        "versionName": "1.6.6",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2108,12 +2108,12 @@
         "name": "Komiku",
         "packageName": "eu.kanade.tachiyomi.extension.id.kaanon.komiku",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-id.kaanon.komiku-v1.6.5.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-id.kaanon.komiku-v1.6.6.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.id.kaanon.komiku.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106005,
-        "versionName": "1.6.5",
+        "versionCode": 106006,
+        "versionName": "1.6.6",
         "contentWarning": "SAFE",
         "sources": [
           {
@@ -2129,12 +2129,12 @@
         "name": "C'moA",
         "packageName": "eu.kanade.tachiyomi.extension.ja.kaanon.cmoa",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.cmoa-v1.6.3.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.cmoa-v1.6.4.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ja.kaanon.cmoa.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106003,
-        "versionName": "1.6.3",
+        "versionCode": 106004,
+        "versionName": "1.6.4",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2171,12 +2171,12 @@
         "name": "eBookJapan",
         "packageName": "eu.kanade.tachiyomi.extension.ja.kaanon.ebookjapan",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.ebookjapan-v1.6.6.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.ebookjapan-v1.6.7.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ja.kaanon.ebookjapan.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106006,
-        "versionName": "1.6.6",
+        "versionCode": 106007,
+        "versionName": "1.6.7",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2192,12 +2192,12 @@
         "name": "KadoComi",
         "packageName": "eu.kanade.tachiyomi.extension.ja.kaanon.kadocomi",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.kadocomi-v1.6.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.kadocomi-v1.6.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ja.kaanon.kadocomi.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106004,
-        "versionName": "1.6.4",
+        "versionCode": 106005,
+        "versionName": "1.6.5",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2213,12 +2213,12 @@
         "name": "Magazine Pocket",
         "packageName": "eu.kanade.tachiyomi.extension.ja.kaanon.magazinepocket",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.magazinepocket-v1.6.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.magazinepocket-v1.6.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ja.kaanon.magazinepocket.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106004,
-        "versionName": "1.6.4",
+        "versionCode": 106005,
+        "versionName": "1.6.5",
         "contentWarning": "SAFE",
         "sources": [
           {
@@ -2234,12 +2234,12 @@
         "name": "Manga Kingdom",
         "packageName": "eu.kanade.tachiyomi.extension.ja.kaanon.mangakingdom",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.mangakingdom-v1.6.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.mangakingdom-v1.6.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ja.kaanon.mangakingdom.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106004,
-        "versionName": "1.6.4",
+        "versionCode": 106005,
+        "versionName": "1.6.5",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2255,12 +2255,12 @@
         "name": "Mecha Comic",
         "packageName": "eu.kanade.tachiyomi.extension.ja.kaanon.mechacomic",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.mechacomic-v1.6.6.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.mechacomic-v1.6.7.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ja.kaanon.mechacomic.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106006,
-        "versionName": "1.6.6",
+        "versionCode": 106007,
+        "versionName": "1.6.7",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2276,12 +2276,12 @@
         "name": "Piccoma",
         "packageName": "eu.kanade.tachiyomi.extension.ja.kaanon.piccoma",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.piccoma-v1.6.3.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.piccoma-v1.6.4.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ja.kaanon.piccoma.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106003,
-        "versionName": "1.6.3",
+        "versionCode": 106004,
+        "versionName": "1.6.4",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2297,12 +2297,12 @@
         "name": "Pixiv Comic",
         "packageName": "eu.kanade.tachiyomi.extension.ja.kaanon.pixivcomic",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.pixivcomic-v1.6.9.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.pixivcomic-v1.6.10.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ja.kaanon.pixivcomic.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106009,
-        "versionName": "1.6.9",
+        "versionCode": 106010,
+        "versionName": "1.6.10",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2360,12 +2360,12 @@
         "name": "SoraRaw",
         "packageName": "eu.kanade.tachiyomi.extension.ja.kaanon.soraraw",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.soraraw-v1.6.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ja.kaanon.soraraw-v1.6.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ja.kaanon.soraraw.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106004,
-        "versionName": "1.6.4",
+        "versionCode": 106005,
+        "versionName": "1.6.5",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2423,12 +2423,12 @@
         "name": "Nexus Toons",
         "packageName": "eu.kanade.tachiyomi.extension.pt.kaanon.nexustoons",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-pt.kaanon.nexustoons-v1.6.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-pt.kaanon.nexustoons-v1.6.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.pt.kaanon.nexustoons.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106004,
-        "versionName": "1.6.4",
+        "versionCode": 106005,
+        "versionName": "1.6.5",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2444,12 +2444,12 @@
         "name": "Com-X",
         "packageName": "eu.kanade.tachiyomi.extension.ru.kaanon.comx",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ru.kaanon.comx-v1.6.45.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ru.kaanon.comx-v1.6.46.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ru.kaanon.comx.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106045,
-        "versionName": "1.6.45",
+        "versionCode": 106046,
+        "versionName": "1.6.46",
         "contentWarning": "SAFE",
         "sources": [
           {
@@ -2468,12 +2468,12 @@
         "name": "MangaBuff",
         "packageName": "eu.kanade.tachiyomi.extension.ru.kaanon.mangabuff",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ru.kaanon.mangabuff-v1.6.9.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-ru.kaanon.mangabuff-v1.6.10.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.ru.kaanon.mangabuff.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106009,
-        "versionName": "1.6.9",
+        "versionCode": 106010,
+        "versionName": "1.6.10",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2573,12 +2573,12 @@
         "name": "Nekopost",
         "packageName": "eu.kanade.tachiyomi.extension.th.kaanon.nekopost",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-th.kaanon.nekopost-v1.6.20.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-th.kaanon.nekopost-v1.6.21.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.th.kaanon.nekopost.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106020,
-        "versionName": "1.6.20",
+        "versionCode": 106021,
+        "versionName": "1.6.21",
         "contentWarning": "MIXED",
         "sources": [
           {
@@ -2636,12 +2636,12 @@
         "name": "WhyToon",
         "packageName": "eu.kanade.tachiyomi.extension.th.kaanon.whytoon",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-th.kaanon.whytoon-v1.6.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/apk/tachiyomi-th.kaanon.whytoon-v1.6.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/NeverPunch/Kaanon/main/icon/eu.kanade.tachiyomi.extension.th.kaanon.whytoon.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106002,
-        "versionName": "1.6.2",
+        "versionCode": 106003,
+        "versionName": "1.6.3",
         "contentWarning": "MIXED",
         "sources": [
           {
