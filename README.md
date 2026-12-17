@@ -40,7 +40,7 @@ Der private Schlüssel liegt nicht in diesem Repository.
 | Atsumaru | Englisch | 1.6.12 | gemischt |
 | BatCave | Englisch | 1.6.17 |  |
 | Comix | Englisch | 1.6.68 | gemischt |
-| Comizy | Englisch | 1.6.13 | gemischt |
+| Comizy | Englisch | 1.6.14 | gemischt |
 | Dynasty Scans | Englisch | 1.6.13 | 18+ |
 | En-thunderscans | Englisch | 1.6.15 |  |
 | Flame Comics | Englisch | 1.6.13 |  |
@@ -54,7 +54,7 @@ Der private Schlüssel liegt nicht in diesem Repository.
 | MangaGeko | Englisch | 1.6.13 | gemischt |
 | Mangago | Englisch | 1.6.49 | gemischt |
 | MangaHub | Englisch | 1.6.54 | gemischt |
-| MangaK | Englisch | 1.6.13 | gemischt |
+| MangaK | Englisch | 1.6.14 | gemischt |
 | Mangakakalot | Englisch | 1.6.14 | gemischt |
 | MangaKatana | Englisch | 1.6.14 | gemischt |
 | Manganato | Englisch | 1.6.16 | gemischt |
@@ -83,7 +83,7 @@ Der private Schlüssel liegt nicht in diesem Repository.
 | Olympus Scanlation | Spanisch | 1.6.13 |  |
 | Yupmanga | Spanisch | 1.6.6 | gemischt |
 | ZonaTMO | Spanisch | 1.6.11 | gemischt |
-| AnimeSama | Französisch | 1.6.15 |  |
+| AnimeSama | Französisch | 1.6.16 |  |
 | Scan-Manga | Französisch | 1.6.7 | gemischt |
 | Sushi-Scan | Französisch | 1.6.13 | gemischt |
 | KomikIndoID | Indonesisch | 1.6.13 | gemischt |
